@@ -1,19 +1,16 @@
 <?php
-$host   = getenv('DB_HOST') ?: '127.0.0.1';
-$port   = getenv('DB_PORT') ?: '3306';
-$dbname = getenv('DB_NAME') ?: 'test';
-$user   = getenv('DB_USER') ?: 'root';
-$pass   = getenv('DB_PASS') ?: '';
+$host   = 'TEMPEL_HOST_TIDB_DISINI';
+$port   = '4000';
+$dbname = 'test';
+$user   = 'TEMPEL_USER_TIDB_DISINI';
+$pass   = 'TEMPEL_PASSWORD_TIDB_DISINI';
 
 $options = [
     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+    Pdo\Mysql::ATTR_SSL_CA       => '/etc/ssl/certs/ca-certificates.crt',
+    Pdo\Mysql::ATTR_SSL_VERIFY_SERVER_CERT => false,
 ];
-
-if ($host !== '127.0.0.1' && $host !== 'localhost') {
-    $options[PDO::MYSQL_ATTR_SSL_CA] = '/etc/ssl/certs/ca-certificates.crt';
-    $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = false;
-}
 
 try {
     $dsn = "mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4";
