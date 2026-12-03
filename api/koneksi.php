@@ -2,8 +2,8 @@
 $host   = 'TEMPEL_HOST_TIDB_DISINI';
 $port   = '4000';
 $dbname = 'test';
-$user   = 'TEMPEL_USER_TIDB_DISINI';
-$pass   = 'TEMPEL_PASSWORD_TIDB_DISINI';
+$user   = '4VPNKgpss5taFsS.root';
+$pass   = 'pPbBRFd3e3Iv1uv6';
 
 $options = [
     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
