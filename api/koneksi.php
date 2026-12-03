@@ -1,5 +1,5 @@
 <?php
-$host   = 'TEMPEL_HOST_TIDB_DISINI';
+$host   = 'gateway01.ap-southeast-1.prod.aws.tidbcloud.com';
 $port   = '4000';
 $dbname = 'test';
 $user   = '4VPNKgpss5taFsS.root';
